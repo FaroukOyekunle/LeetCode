@@ -19,13 +19,15 @@ Output: [true,false]
 Explanation:
 Request 0: Person 0 and person 2 can be friends, so they become direct friends. 
 Request 1: Person 2 and person 1 cannot be friends since person 0 and person 1 would be indirect friends (1--2--0).
+
 Example 2:
 
-Input: n = 3, restrictions = [[0,1]], requests = [[1,2],[0,2]]
-Output: [true,false]
-Explanation:
-Request 0: Person 1 and person 2 can be friends, so they become direct friends.
-Request 1: Person 0 and person 2 cannot be friends since person 0 and person 1 would be indirect friends (0--2--1).
+	Input: n = 3, restrictions = [[0,1]], requests = [[1,2],[0,2]]
+	Output: [true,false]
+	
+	Explanation:
+	Request 0: Person 1 and person 2 can be friends, so they become direct friends.
+	Request 1: Person 0 and person 2 cannot be friends since person 0 and person 1 would be indirect friends (0--2--1).
 
 Example 3:
 
