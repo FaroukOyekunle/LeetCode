@@ -5,7 +5,6 @@ namespace DailyQuestion
 {
     public class ApplyDscountEverynOrders
     {
-
         public class Cashier
         {
             private readonly int discountPercentage;
