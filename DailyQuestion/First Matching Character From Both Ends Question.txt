@@ -32,18 +32,16 @@ No smaller index satisfies the condition, so the answer is 1.
 
 Example 3:
 
-Input: s = "abcdab"
+	Input: s = "abcdab"
 
-Output: -1
+	Output: -1
 
-Explanation:
+	Explanation:
 
-​​​​​​​For every index i, the characters at positions i and n - i - 1 are different.
+	​​​​​​​For every index i, the characters at positions i and n - i - 1 are different.
 
-Therefore, no valid index exists, so the answer is -1.
-
- 
-
+	Therefore, no valid index exists, so the answer is -1.
+	
 Constraints:
 
 *	1 <= n == s.length <= 100
