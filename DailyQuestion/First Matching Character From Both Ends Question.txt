@@ -20,15 +20,15 @@ No smaller index satisfies the condition, so the answer is 1.
 
 Example 2:
 
-Input: s = "abc"
+	Input: s = "abc"
 
-Output: 1
+	Output: 1
 
-Explanation:
+	Explanation:
 
-​​​​​​​At index i = 1, the two compared positions coincide, so both characters are 'b'.
+	​​​​​​​At index i = 1, the two compared positions coincide, so both characters are 'b'.
 
-No smaller index satisfies the condition, so the answer is 1.
+	No smaller index satisfies the condition, so the answer is 1.
 
 Example 3:
 
