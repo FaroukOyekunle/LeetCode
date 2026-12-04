@@ -4,19 +4,18 @@ Return the smallest index i such that s[i] == s[n - i - 1].
 
 If no such index exists, return -1.
 
- 
 
 Example 1:
 
-Input: s = "abcacbd"
+	Input: s = "abcacbd"
 
-Output: 1
+	Output: 1
 
-Explanation:
+	Explanation:
 
-At index i = 1, s[1] and s[5] are both 'b'.
+	At index i = 1, s[1] and s[5] are both 'b'.
 
-No smaller index satisfies the condition, so the answer is 1.
+	No smaller index satisfies the condition, so the answer is 1.
 
 Example 2:
 
