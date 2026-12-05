@@ -12,14 +12,14 @@ Note: Consider the alphabet as circular, thus 'a' and 'z' are consecutive.
 
 Example 1:
 
-Input: s = "abc"
+	Input: s = "abc"
 
-Output: "c"
+	Output: "c"
 
-Explanation:
+	Explanation:
 
-Remove "ab" from the string, leaving "c" as the remaining string.
-No further operations are possible. Thus, the resulting string after all possible removals is "c".
+	*	Remove "ab" from the string, leaving "c" as the remaining string.
+	*	No further operations are possible. Thus, the resulting string after all possible removals is "c".
 
 Example 2:
 
