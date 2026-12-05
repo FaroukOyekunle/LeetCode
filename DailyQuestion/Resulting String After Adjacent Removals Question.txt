@@ -31,16 +31,17 @@ Explanation:
 Remove "dc" from the string, leaving "ab" as the remaining string.
 Remove "ab" from the string, leaving "" as the remaining string.
 No further operations are possible. Thus, the resulting string after all possible removals is "".
+
 Example 3:
 
-Input: s = "zadb"
+	Input: s = "zadb"
 
-Output: "db"
+	Output: "db"
 
-Explanation:
+	Explanation:
 
-Remove "za" from the string, leaving "db" as the remaining string.
-No further operations are possible. Thus, the resulting string after all possible removals is "db".
+	*	Remove "za" from the string, leaving "db" as the remaining string.
+	*	No further operations are possible. Thus, the resulting string after all possible removals is "db".
  
 
 Constraints:
