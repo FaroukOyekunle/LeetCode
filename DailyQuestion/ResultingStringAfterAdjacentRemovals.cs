@@ -4,7 +4,7 @@ using System.Collections.Generic;
 namespace DailyQuestion
 {
     public class ResultingStringAfterAdjacentRemovals
-    {m
+    {
         public string ResultingString(string inputString)
         {
             Stack<char> remainingCharacters = new Stack<char>();
