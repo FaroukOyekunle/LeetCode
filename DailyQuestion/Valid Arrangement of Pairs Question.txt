@@ -4,8 +4,6 @@ Return any valid arrangement of pairs.
 
 Note: The inputs will be generated such that there exists a valid arrangement of pairs.
 
- 
-
 Example 1:
 
 	Input: pairs = [[5,1],[4,5],[11,9],[9,4]]
