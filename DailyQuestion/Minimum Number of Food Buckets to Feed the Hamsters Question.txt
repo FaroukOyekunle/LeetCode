@@ -15,12 +15,13 @@ Input: hamsters = "H..H"
 Output: 2
 Explanation: We place two food buckets at indices 1 and 2.
 It can be shown that if we place only one food bucket, one of the hamsters will not be fed.
+
 Example 2:
 
-
-Input: hamsters = ".H.H."
-Output: 1
-Explanation: We place one food bucket at index 2.
+	Input: hamsters = ".H.H."
+	Output: 1
+	
+	Explanation: We place one food bucket at index 2.
 
 Example 3:
 
