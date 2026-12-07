@@ -21,14 +21,15 @@ Example 2:
 Input: hamsters = ".H.H."
 Output: 1
 Explanation: We place one food bucket at index 2.
+
 Example 3:
 
 
-Input: hamsters = ".HHH."
-Output: -1
-Explanation: If we place a food bucket at every empty index as shown, the hamster at index 2 will not be able to eat.
+	Input: hamsters = ".HHH."
+	Output: -1
+	
+	Explanation: If we place a food bucket at every empty index as shown, the hamster at index 2 will not be able to eat.
  
-
 Constraints:
 
 *	1 <= hamsters.length <= 105
