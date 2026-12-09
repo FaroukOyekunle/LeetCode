@@ -11,10 +11,11 @@ A substring is a contiguous non-empty sequence of characters within a string.
 
 Example 1:
 
-Input: s = "fool3e7bar", sub = "leet", mappings = [["e","3"],["t","7"],["t","8"]]
-Output: true
-Explanation: Replace the first 'e' in sub with '3' and 't' in sub with '7'.
-Now sub = "l3e7" is a substring of s, so we return true.
+	Input: s = "fool3e7bar", sub = "leet", mappings = [["e","3"],["t","7"],["t","8"]]
+	Output: true
+	
+	Explanation: Replace the first 'e' in sub with '3' and 't' in sub with '7'.
+		Now sub = "l3e7" is a substring of s, so we return true.
 
 Example 2:
 
