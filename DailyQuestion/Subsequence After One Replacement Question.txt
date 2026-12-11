@@ -18,15 +18,14 @@ Replace s[1] from 'a' to 'h'. The resulting string is "cht".
 "cht" is a subsequence of "chat" because we can match 'c', 'h', and 't' in order.
 Example 2:
 
-Input: s = "plane", t = "apple"
+	Input: s = "plane", t = "apple"
 
-Output: false
+	Output: false
 
-Explanation:
+	Explanation:
 
-The characters 'p', 'l', and 'e' can be matched in t, but the remaining characters cannot be matched while preserving the required order.
-Even after replacing any one character in s, it is impossible to make s a subsequence of t.
- 
+	The characters 'p', 'l', and 'e' can be matched in t, but the remaining characters cannot be matched while preserving the required order.
+	Even after replacing any one character in s, it is impossible to make s a subsequence of t.
 
 Constraints:
 
