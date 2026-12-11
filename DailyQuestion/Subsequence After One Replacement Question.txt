@@ -4,18 +4,16 @@ You may choose at most one index in s and replace the character at that index wi
 
 Return true if it is possible to make s a subsequence of t; otherwise, return false.
 
- 
-
 Example 1:
 
-Input: s = "cat", t = "chat"
+	Input: s = "cat", t = "chat"
 
-Output: true
+	Output: true
 
-Explanation:
+	Explanation:
 
-Replace s[1] from 'a' to 'h'. The resulting string is "cht".
-"cht" is a subsequence of "chat" because we can match 'c', 'h', and 't' in order.
+	*	Replace s[1] from 'a' to 'h'. The resulting string is "cht".
+	*	"cht" is a subsequence of "chat" because we can match 'c', 'h', and 't' in order.
 
 Example 2:
 
