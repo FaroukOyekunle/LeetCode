@@ -10,13 +10,13 @@ Return an integer denoting the maximum product achievable.
 
 Example 1:
 
-Input: nums = [-5,7,0]
+	Input: nums = [-5,7,0]
 
-Output: 3500000
+	Output: 3500000
 
-Explanation:
+	Explanation:
 
-Replacing 0 with -105 gives the array [-5, 7, -105], which has a product (-5) * 7 * (-105) = 3500000. The maximum product is 3500000.
+	Replacing 0 with -105 gives the array [-5, 7, -105], which has a product (-5) * 7 * (-105) = 3500000. The maximum product is 3500000.
 
 Example 2:
 
