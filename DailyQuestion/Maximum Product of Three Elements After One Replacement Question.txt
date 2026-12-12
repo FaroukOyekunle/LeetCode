@@ -6,8 +6,6 @@ After performing this single replacement, determine the maximum possible product
 
 Return an integer denoting the maximum product achievable.
 
- 
-
 Example 1:
 
 	Input: nums = [-5,7,0]
