@@ -13,12 +13,13 @@ Note that shift(c, x) is not a preloaded function, but an operation to be implem
 
 Example 1:
 
-Input: s = "a1c1e1"
-Output: "abcdef"
-Explanation: The digits are replaced as follows:
-- s[1] -> shift('a',1) = 'b'
-- s[3] -> shift('c',1) = 'd'
-- s[5] -> shift('e',1) = 'f'
+	Input: s = "a1c1e1"
+	Output: "abcdef"
+	
+	Explanation: The digits are replaced as follows:
+		- s[1] -> shift('a',1) = 'b'
+		- s[3] -> shift('c',1) = 'd'
+		- s[5] -> shift('e',1) = 'f'
 
 Example 2:
 
