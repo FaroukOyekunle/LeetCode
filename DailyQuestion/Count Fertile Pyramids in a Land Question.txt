@@ -17,12 +17,12 @@ Given a 0-indexed m x n binary matrix grid representing the farmland, return the
 
 Example 1:
 
-
-Input: grid = [[0,1,1,0],[1,1,1,1]]
-Output: 2
-Explanation: The 2 possible pyramidal plots are shown in blue and red respectively.
-There are no inverse pyramidal plots in this grid. 
-Hence total number of pyramidal and inverse pyramidal plots is 2 + 0 = 2.
+	Input: grid = [[0,1,1,0],[1,1,1,1]]
+	Output: 2
+	
+	Explanation: The 2 possible pyramidal plots are shown in blue and red respectively.
+		There are no inverse pyramidal plots in this grid. 
+		Hence total number of pyramidal and inverse pyramidal plots is 2 + 0 = 2.
 
 Example 2:
 
