@@ -2,8 +2,9 @@ A farmer has a rectangular grid of land with m rows and n columns that can be di
 
 A pyramidal plot of land can be defined as a set of cells with the following criteria:
 
-The number of cells in the set has to be greater than 1 and all cells must be fertile.
-The apex of a pyramid is the topmost cell of the pyramid. The height of a pyramid is the number of rows it covers. Let (r, c) be the apex of the pyramid, and its height be h. Then, the plot comprises of cells (i, j) where r <= i <= r + h - 1 and c - (i - r) <= j <= c + (i - r).
+	1.	The number of cells in the set has to be greater than 1 and all cells must be fertile.
+	2.	The apex of a pyramid is the topmost cell of the pyramid. The height of a pyramid is the number of rows it covers. Let (r, c) be the apex of the pyramid, and its height be h. Then, the plot comprises of cells (i, j) where r <= i <= r + h - 1 and c - (i - r) <= j <= c + (i - r).
+
 An inverse pyramidal plot of land can be defined as a set of cells with similar criteria:
 
 	1.	The number of cells in the set has to be greater than 1 and all cells must be fertile.
