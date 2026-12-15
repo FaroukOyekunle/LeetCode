@@ -23,14 +23,14 @@ Input: land = [[1,1],[1,1]]
 Output: [[0,0,1,1]]
 Explanation:
 The first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].
+
 Example 3:
 
-
-Input: land = [[0]]
-Output: []
-Explanation:
-There are no groups of farmland.
- 
+	Input: land = [[0]]
+	Output: []
+	
+	Explanation:
+		There are no groups of farmland.
 
 Constraints:
 
