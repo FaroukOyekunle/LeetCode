@@ -6,8 +6,6 @@ land can be represented by a coordinate system where the top left corner of land
 
 Return a 2D array containing the 4-length arrays described above for each group of farmland in land. If there are no groups of farmland, return an empty array. You may return the answer in any order.
 
- 
-
 Example 1:
 
 	Input: land = [[1,0,0],[0,1,1],[0,1,1]]
