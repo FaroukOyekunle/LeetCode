@@ -7,19 +7,17 @@ Note that i represents the order of the subarray: 1 for the first subarray, 2 fo
 
 Return the minimum total cost possible from any valid division.
 
- 
-
 Example 1:
 
-Input: nums = [3,1,4], cost = [4,6,6], k = 1
+	Input: nums = [3,1,4], cost = [4,6,6], k = 1
 
-Output: 110
+	Output: 110
 
-Explanation:
+	Explanation:
 
-The minimum total cost possible can be achieved by dividing nums into subarrays [3, 1] and [4].
-The cost of the first subarray [3,1] is (3 + 1 + 1 * 1) * (4 + 6) = 50.
-The cost of the second subarray [4] is (3 + 1 + 4 + 1 * 2) * 6 = 60.
+		*	The minimum total cost possible can be achieved by dividing nums into subarrays [3, 1] and [4].
+		*	The cost of the first subarray [3,1] is (3 + 1 + 1 * 1) * (4 + 6) = 50.
+		*	The cost of the second subarray [4] is (3 + 1 + 4 + 1 * 2) * 6 = 60.
 
 Example 2:
 
