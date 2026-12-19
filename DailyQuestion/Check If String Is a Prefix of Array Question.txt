@@ -4,8 +4,6 @@ A string s is a prefix string of words if s can be made by concatenating the fir
 
 Return true if s is a prefix string of words, or false otherwise.
 
- 
-
 Example 1:
 
 	Input: s = "iloveleetcode", words = ["i","love","leetcode","apples"]
