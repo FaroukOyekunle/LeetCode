@@ -16,17 +16,18 @@ Note: The test cases are generated such that the number of consecutive digits in
 
 Example 1:
 
-Input: s1 = "internationalization", s2 = "i18n"
-Output: true
-Explanation: It is possible that "internationalization" was the original string.
-- "internationalization" 
-  -> Split:       ["internationalization"]
-  -> Do not replace any element
-  -> Concatenate:  "internationalization", which is s1.
-- "internationalization"
-  -> Split:       ["i", "nternationalizatio", "n"]
-  -> Replace:     ["i", "18",                 "n"]
-  -> Concatenate:  "i18n", which is s2
+	Input: s1 = "internationalization", s2 = "i18n"
+	Output: true
+	
+	Explanation: It is possible that "internationalization" was the original string.
+		- "internationalization" 
+		  -> Split:       ["internationalization"]
+		  -> Do not replace any element
+		  -> Concatenate:  "internationalization", which is s1.
+		- "internationalization"
+		  -> Split:       ["i", "nternationalizatio", "n"]
+		  -> Replace:     ["i", "18",                 "n"]
+		  -> Concatenate:  "i18n", which is s2
 
 Example 2:
 
