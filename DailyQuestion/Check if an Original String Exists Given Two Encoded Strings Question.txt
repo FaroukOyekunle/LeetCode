@@ -27,19 +27,21 @@ Explanation: It is possible that "internationalization" was the original string.
   -> Split:       ["i", "nternationalizatio", "n"]
   -> Replace:     ["i", "18",                 "n"]
   -> Concatenate:  "i18n", which is s2
+
 Example 2:
 
-Input: s1 = "l123e", s2 = "44"
-Output: true
-Explanation: It is possible that "leetcode" was the original string.
-- "leetcode" 
-  -> Split:      ["l", "e", "et", "cod", "e"]
-  -> Replace:    ["l", "1", "2",  "3",   "e"]
-  -> Concatenate: "l123e", which is s1.
-- "leetcode" 
-  -> Split:      ["leet", "code"]
-  -> Replace:    ["4",    "4"]
-  -> Concatenate: "44", which is s2.
+	Input: s1 = "l123e", s2 = "44"
+	Output: true
+	
+	Explanation: It is possible that "leetcode" was the original string.
+		- "leetcode" 
+		  -> Split:      ["l", "e", "et", "cod", "e"]
+		  -> Replace:    ["l", "1", "2",  "3",   "e"]
+		  -> Concatenate: "l123e", which is s1.
+		- "leetcode" 
+		  -> Split:      ["leet", "code"]
+		  -> Replace:    ["4",    "4"]
+		  -> Concatenate: "44", which is s2.
 
 Example 3:
 
