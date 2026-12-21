@@ -40,15 +40,16 @@ Explanation: It is possible that "leetcode" was the original string.
   -> Split:      ["leet", "code"]
   -> Replace:    ["4",    "4"]
   -> Concatenate: "44", which is s2.
+
 Example 3:
 
-Input: s1 = "a5b", s2 = "c5b"
-Output: false
-Explanation: It is impossible.
-- The original string encoded as s1 must start with the letter 'a'.
-- The original string encoded as s2 must start with the letter 'c'.
+	Input: s1 = "a5b", s2 = "c5b"
+	Output: false
+	
+	Explanation: It is impossible.
+		- The original string encoded as s1 must start with the letter 'a'.
+		- The original string encoded as s2 must start with the letter 'c'.
  
-
 Constraints:
 
 *	1 <= s1.length, s2.length <= 40
