@@ -27,19 +27,19 @@ Explanation:
 
 s has two distinct characters ('a' and 'b') with frequencies of 2 and 2, respectively.
 Since we can have at most k = 2 distinct characters, no deletions are required. Thus, the answer is 0.
+
 Example 3:
 
-Input: s = "yyyzz", k = 1
+	Input: s = "yyyzz", k = 1
 
-Output: 2
+	Output: 2
 
-Explanation:
+	Explanation:
 
-s has two distinct characters ('y' and 'z') with frequencies of 3 and 2, respectively.
-Since we can have at most k = 1 distinct character, remove all occurrences of any one character from the string.
-Removing all 'z' results in at most k distinct characters. Thus, the answer is 2.
+		*	s has two distinct characters ('y' and 'z') with frequencies of 3 and 2, respectively.
+		*	Since we can have at most k = 1 distinct character, remove all occurrences of any one character from the string.
+		*	Removing all 'z' results in at most k distinct characters. Thus, the answer is 2.
  
-
 Constraints:
 
 *	1 <= s.length <= 16
