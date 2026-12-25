@@ -17,14 +17,16 @@ Output: 2
 Explanation: Status can be:
 - [off] by pressing button 1
 - [on] by pressing button 2
+
 Example 2:
 
-Input: n = 2, presses = 1
-Output: 3
-Explanation: Status can be:
-- [off, off] by pressing button 1
-- [on, off] by pressing button 2
-- [off, on] by pressing button 3
+	Input: n = 2, presses = 1
+	Output: 3
+	
+	Explanation: Status can be:
+		- [off, off] by pressing button 1
+		- [on, off] by pressing button 2
+		- [off, on] by pressing button 3
 
 Example 3:
 
