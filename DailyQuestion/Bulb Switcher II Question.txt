@@ -25,16 +25,17 @@ Explanation: Status can be:
 - [off, off] by pressing button 1
 - [on, off] by pressing button 2
 - [off, on] by pressing button 3
+
 Example 3:
 
-Input: n = 3, presses = 1
-Output: 4
-Explanation: Status can be:
-- [off, off, off] by pressing button 1
-- [on, off, on] by pressing button 2
-- [off, on, off] by pressing button 3
-- [off, on, on] by pressing button 4
- 
+	Input: n = 3, presses = 1
+	Output: 4
+	
+	Explanation: Status can be:
+		- [off, off, off] by pressing button 1
+		- [on, off, on] by pressing button 2
+		- [off, on, off] by pressing button 3
+		- [off, on, on] by pressing button 4
 
 Constraints:
 
