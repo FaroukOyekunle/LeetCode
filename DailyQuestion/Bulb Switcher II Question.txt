@@ -8,15 +8,14 @@ You must make exactly presses button presses in total. For each press, you may p
 
 Given the two integers n and presses, return the number of different possible statuses after performing all presses button presses.
 
- 
-
 Example 1:
 
-Input: n = 1, presses = 1
-Output: 2
-Explanation: Status can be:
-- [off] by pressing button 1
-- [on] by pressing button 2
+	Input: n = 1, presses = 1
+	Output: 2
+	
+	Explanation: Status can be:
+		- [off] by pressing button 1
+		- [on] by pressing button 2
 
 Example 2:
 
