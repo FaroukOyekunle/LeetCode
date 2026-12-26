@@ -8,21 +8,19 @@ If the bulbs[i]th light bulb is currently off, switch it on.
 Otherwise, switch it off.
 Return the list of integers denoting the light bulbs that are on in the end, sorted in ascending order. If no bulb is on, return an empty list.
 
- 
-
 Example 1:
 
-Input: bulbs = [10,30,20,10]
+	Input: bulbs = [10,30,20,10]
 
-Output: [20,30]
+	Output: [20,30]
 
-Explanation:
+	Explanation:
 
-The bulbs[0] = 10th light bulb is currently off. We switch it on.
-The bulbs[1] = 30th light bulb is currently off. We switch it on.
-The bulbs[2] = 20th light bulb is currently off. We switch it on.
-The bulbs[3] = 10th light bulb is currently on. We switch it off.
-In the end, the 20th and the 30th light bulbs are on.
+	*	The bulbs[0] = 10th light bulb is currently off. We switch it on.
+	*	The bulbs[1] = 30th light bulb is currently off. We switch it on.
+	*	The bulbs[2] = 20th light bulb is currently off. We switch it on.
+	*	The bulbs[3] = 10th light bulb is currently on. We switch it off.
+	*	In the end, the 20th and the 30th light bulbs are on.
 
 Example 2:
 
