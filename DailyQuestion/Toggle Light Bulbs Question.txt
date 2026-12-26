@@ -23,19 +23,19 @@ The bulbs[1] = 30th light bulb is currently off. We switch it on.
 The bulbs[2] = 20th light bulb is currently off. We switch it on.
 The bulbs[3] = 10th light bulb is currently on. We switch it off.
 In the end, the 20th and the 30th light bulbs are on.
+
 Example 2:
 
-Input: bulbs = [100,100]
+	Input: bulbs = [100,100]
 
-Output: []
+	Output: []
 
-Explanation:
+	Explanation:
 
-The bulbs[0] = 100th light bulb is currently off. We switch it on.
-The bulbs[1] = 100th light bulb is currently on. We switch it off.
-In the end, no light bulb is on.
+	*	The bulbs[0] = 100th light bulb is currently off. We switch it on.
+	*	The bulbs[1] = 100th light bulb is currently on. We switch it off.
+	*	In the end, no light bulb is on.
  
-
 Constraints:
 
 *	1 <= bulbs.length <= 100
