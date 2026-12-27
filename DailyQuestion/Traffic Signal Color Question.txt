@@ -21,15 +21,13 @@ Since timer = 60, and 30 < timer <= 90, the answer is "Red".
 
 Example 2:
 
-Input: timer = 5
+	Input: timer = 5
 
-Output: "Invalid"
+	Output: "Invalid"
 
-Explanation:
+	Explanation:
 
-Since timer = 5, it does not satisfy any of the given conditions, the answer is "Invalid".
-
- 
+	Since timer = 5, it does not satisfy any of the given conditions, the answer is "Invalid".
 
 Constraints:
 
