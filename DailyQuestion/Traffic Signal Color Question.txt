@@ -7,17 +7,15 @@ If timer == 30, the signal is "Orange"
 If 30 < timer <= 90, the signal is "Red"
 Return the current state of the signal. If none of the above conditions are met, return "Invalid".
 
- 
-
 Example 1:
 
-Input: timer = 60
+	Input: timer = 60
 
-Output: "Red"
+	Output: "Red"
 
-Explanation:
+	Explanation:
 
-Since timer = 60, and 30 < timer <= 90, the answer is "Red".
+	Since timer = 60, and 30 < timer <= 90, the answer is "Red".
 
 Example 2:
 
