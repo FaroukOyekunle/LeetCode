@@ -28,15 +28,15 @@ Therefore, the minimum number of additional bulbs required is 2.
 
 Example 2:
 
-Input: lights = [0,0,0,2,0]
+	Input: lights = [0,0,0,2,0]
 
-Output: 1
+	Output: 1
 
-Explanation:
+	Explanation:
 
-Since lights[3] = 2, the working bulb at position 3 illuminates positions [1, 2, 3, 4].
-Installing an additional bulb at position 1 illuminates positions [0, 1, 2], making every position visible.
-Therefore, the minimum number of additional bulbs required is 1.
+		*	Since lights[3] = 2, the working bulb at position 3 illuminates positions [1, 2, 3, 4].
+		*	Installing an additional bulb at position 1 illuminates positions [0, 1, 2], making every position visible.
+		*	Therefore, the minimum number of additional bulbs required is 1.
  
 
 Constraints:
