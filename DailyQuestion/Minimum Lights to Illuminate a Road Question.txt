@@ -14,17 +14,17 @@ Return the minimum number of additional bulbs required to make every position on
 
 Example 1:
 
-Input: lights = [0,0,0,0]
+	Input: lights = [0,0,0,0]
 
-Output: 2
+	Output: 2
 
-Explanation:
+	Explanation:
 
-One optimal placement is:
+		One optimal placement is:
 
-Install an additional bulb at position 1, illuminating positions [0, 1, 2].
-Install an additional bulb at position 3, illuminating positions [2, 3].
-Therefore, the minimum number of additional bulbs required is 2.
+			*	Install an additional bulb at position 1, illuminating positions [0, 1, 2].
+			*	Install an additional bulb at position 3, illuminating positions [2, 3].
+		Therefore, the minimum number of additional bulbs required is 2.
 
 Example 2:
 
