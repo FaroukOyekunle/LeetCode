@@ -10,8 +10,6 @@ You may install additional bulbs at any positions. Each additional bulb installe
 
 Return the minimum number of additional bulbs required to make every position on the road visible.
 
- 
-
 Example 1:
 
 	Input: lights = [0,0,0,0]
