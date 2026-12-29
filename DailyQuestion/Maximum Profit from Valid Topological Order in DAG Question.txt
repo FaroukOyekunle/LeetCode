@@ -18,12 +18,12 @@ Example 1:
 
 	Explanation:
 
-	Node 1 depends on node 0, so a valid order is [0, 1].
+		Node 1 depends on node 0, so a valid order is [0, 1].
 
-	Node	Processing Order	Score	Multiplier	Profit Calculation
-	0	1st	2	1	2 × 1 = 2
-	1	2nd	3	2	3 × 2 = 6
-	The maximum total profit achievable over all valid topological orders is 2 + 6 = 8.
+		Node	Processing Order	Score	Multiplier	Profit Calculation
+		0	1st	2	1	2 × 1 = 2
+		1	2nd	3	2	3 × 2 = 6
+		The maximum total profit achievable over all valid topological orders is 2 + 6 = 8.
 
 Example 2:
 
