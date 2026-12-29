@@ -12,20 +12,18 @@ A topological order of a DAG is a linear ordering of its nodes such that for eve
 
 Example 1:
 
-Input: n = 2, edges = [[0,1]], score = [2,3]
+	Input: n = 2, edges = [[0,1]], score = [2,3]
 
-Output: 8
+	Output: 8
 
-Explanation:
+	Explanation:
 
+	Node 1 depends on node 0, so a valid order is [0, 1].
 
-
-Node 1 depends on node 0, so a valid order is [0, 1].
-
-Node	Processing Order	Score	Multiplier	Profit Calculation
-0	1st	2	1	2 × 1 = 2
-1	2nd	3	2	3 × 2 = 6
-The maximum total profit achievable over all valid topological orders is 2 + 6 = 8.
+	Node	Processing Order	Score	Multiplier	Profit Calculation
+	0	1st	2	1	2 × 1 = 2
+	1	2nd	3	2	3 × 2 = 6
+	The maximum total profit achievable over all valid topological orders is 2 + 6 = 8.
 
 Example 2:
 
