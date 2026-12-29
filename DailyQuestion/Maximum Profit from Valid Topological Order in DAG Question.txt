@@ -29,23 +29,19 @@ The maximum total profit achievable over all valid topological orders is 2 + 6 =
 
 Example 2:
 
-Input: n = 3, edges = [[0,1],[0,2]], score = [1,6,3]
+	Input: n = 3, edges = [[0,1],[0,2]], score = [1,6,3]
 
-Output: 25
+	Output: 25
 
-Explanation:
+	Explanation:
 
+		Nodes 1 and 2 depend on node 0, so the most optimal valid order is [0, 2, 1].
 
-
-Nodes 1 and 2 depend on node 0, so the most optimal valid order is [0, 2, 1].
-
-Node	Processing Order	Score	Multiplier	Profit Calculation
-0	1st	1	1	1 × 1 = 1
-2	2nd	3	2	3 × 2 = 6
-1	3rd	6	3	6 × 3 = 18
-The maximum total profit achievable over all valid topological orders is 1 + 6 + 18 = 25.
-
- 
+		Node	Processing Order	Score	Multiplier	Profit Calculation
+		0	1st	1	1	1 × 1 = 1
+		2	2nd	3	2	3 × 2 = 6
+		1	3rd	6	3	6 × 3 = 18
+		The maximum total profit achievable over all valid topological orders is 1 + 6 + 18 = 25.
 
 Constraints:
 
