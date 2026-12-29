@@ -8,8 +8,6 @@ Return the maximum possible profit achievable with an optimal topological order.
 
 A topological order of a DAG is a linear ordering of its nodes such that for every directed edge u → v, node u comes before v in the ordering.
 
- 
-
 Example 1:
 
 	Input: n = 2, edges = [[0,1]], score = [2,3]
